@@ -9,5 +9,5 @@ It is not a replacement for the `TBB`, ProxAllium does not come with any browser
 ## Where do I download ProxAllium?
 You can find the 7-zip packages at the "[Releases](https://github.com/DcodingTheWeb/ProxAllium/releases)" page
 
-## Where can I find the main developer?
-You can find me ([TheDcoder](https://github.com/TheDcoder)) at the [Dcoding The Web's Forum](http://forum.dcodingtheweb.com) or at [#DTW in freenode](http://forum.dcodingtheweb.com/showthread.php?tid=8&pid=24#pid24) ([Webchat is avaible too!](https://kiwiirc.com/client/chat.freenode.net:+7000/?nick=DTW_WebchatUser?#DTW)).
+## I have a question, where can I ask?
+You can ask your questions at the [Dcoding The Web's Forum](http://forum.dcodingtheweb.com) or at [#DTW in freenode](http://forum.dcodingtheweb.com/showthread.php?tid=8&pid=24#pid24) ([Webchat is avaible too!](https://kiwiirc.com/client/chat.freenode.net:+7000/?nick=DTW_WebchatUser?#DTW)).
