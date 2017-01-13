@@ -7,6 +7,6 @@ To subscribe, send a mail with `subscribe` as the subject to `news-request@proxa
 
 ## Precautions and Information
 * Your Email is **private** and is **not distributed** to anyone!
-* You will receive emails from `news@proxallium.tuxfamily.org`, so make sure that it is in your whitelist/address book/contacts. You don't want to find those important notifications in your spam folder!
+* You will receive emails from `mailman@proxallium.tuxfamily.org`, so make sure that it is in your whitelist/address book/contacts. You don't want to find those important notifications in your spam folder!
 * **Do no reply to email notifications**! They will not reach anyone, the mailing list only accepts emails from administrators
 * To unsubscribe, just follow the same procedure as Subscribing except use the subject of the emails as `unsubscribe`
